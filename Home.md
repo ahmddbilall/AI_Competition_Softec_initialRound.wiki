@@ -3,29 +3,23 @@ Welcome to the AI_Competition_Softec wiki!
 
 Here are the steps we need to complete for the AI competition:
 
-1. Preprocessing Data
-2. Exploratory Data Analysis (EDA)
-3. Training Model
-4. Evaluating Model Performance
-5. Fine-Tuning Model
-6. Documentation and Reporting
+1. Data Preparation
+2. Data Analysis, EDA
+3. Model Selection
+4. Model Optimization
+5. ROC curve of training and testing data
+6. Evaluation Metrics
+
 
 ## ⏳ In Progress
 
-[] Problem understanding 
+[🌱] Problem understanding 
 
 
 ## 🎯 Done
 
 - [✔️] Team Formation
 - [✔️] Competition Registration
-
-
-
-
-
-
-
 
 
 
