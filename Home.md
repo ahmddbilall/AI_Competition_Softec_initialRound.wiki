@@ -18,3 +18,6 @@ Here are the steps we need to complete for the AI competition:
 
 - [✔️] Team Formation
 - [✔️] Competition Registration
+
+---
+---
